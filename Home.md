@@ -1,6 +1,6 @@
 # Welcome to the planning-poker wiki!
 
-Planning poker was developed to be a digital version of agile planning poker. 
+Planning poker was developed to be a digital version of agile planning poker also known as Scrum poker. 
 
 A demo version of the application can be found at [https://matts-planning-poker.herokuapp.com/](https://matts-planning-poker.herokuapp.com/) this is still a work in progress so the interface and features may change.
 
